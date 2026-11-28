@@ -3,10 +3,10 @@ require "open3"
 require "timeout"
 
 class Herder < Formula
-  desc "Dispatch, track and verify coding agent runs"
+  desc "Delegate coding tasks to Claude Code, Codex or Vibe and verify the changes"
   homepage "https://github.com/Shaance/herder"
-  url "https://github.com/Shaance/herder/releases/download/v0.7.0/herder-macos-universal.tar.gz"
-  sha256 "b1d41c77fc318ae3d10c5595538ffb4447c52942bf91bbdef213d98b18232ade"
+  url "https://github.com/Shaance/herder/releases/download/v0.8.0/herder-macos-universal.tar.gz"
+  sha256 "38482b2dd54b4ab62565e519397a4fef93a905452bf80896654ba15457ef0f4b"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
