@@ -5,8 +5,8 @@ require "timeout"
 class Herder < Formula
   desc "Delegate coding tasks to Claude Code, Codex or Vibe and verify the changes"
   homepage "https://github.com/Shaance/herder"
-  url "https://github.com/Shaance/herder/releases/download/v0.12.0/herder-macos-universal.tar.gz"
-  sha256 "a2da7fa2a82e64dc3b203617c9ba0ab28c523273960d3fda6a67a24b249309ab"
+  url "https://github.com/Shaance/herder/releases/download/v0.13.0/herder-macos-universal.tar.gz"
+  sha256 "39aeff9ee188827349cb15473635dfad2fcc676e7cedf032c0e698b6770ed446"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :macos
