@@ -5,23 +5,23 @@ class Hn < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Shaance/hn/releases/download/tui-v0.5.0/hn-0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "05a042f244860cfbf394726600fd9296961e196dcdd00474b0fd3c92a69baa5c"
+      url "https://github.com/Shaance/hn/releases/download/tui-v0.6.0/hn-0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "38d8cfdb056aea43d437df8f9c66b736b348f5a9dc9f00d11128a429a2b000c4"
     end
     on_intel do
-      url "https://github.com/Shaance/hn/releases/download/tui-v0.5.0/hn-0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "73ecb9c2e8c5de038ba7011ece06482716e9e5875e4fa870483a44a2b9e5b64a"
+      url "https://github.com/Shaance/hn/releases/download/tui-v0.6.0/hn-0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "998dc16b535f09a06e4e3f3934fd1e92a934dbd6d74431a30c25a37d120da837"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Shaance/hn/releases/download/tui-v0.5.0/hn-0.5.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "90fde7681f6f6a32a9e38a8f86c492fb40386e8d3ca711bb4bb1fd4184842cb1"
+      url "https://github.com/Shaance/hn/releases/download/tui-v0.6.0/hn-0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fb48aa367d37934119e510b7bd2aab47dff8c9f31e40063782cf10ca3e050283"
     end
     on_intel do
-      url "https://github.com/Shaance/hn/releases/download/tui-v0.5.0/hn-0.5.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b13446c525e0cd6c8d691e5dc5066939707b556487863046b5d8d15420451cea"
+      url "https://github.com/Shaance/hn/releases/download/tui-v0.6.0/hn-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9fdb645d5b2fce18960266a4849764e3d3f35020fe3ced8fd1c6442da0337de4"
     end
 
     depends_on "openssl@3"
